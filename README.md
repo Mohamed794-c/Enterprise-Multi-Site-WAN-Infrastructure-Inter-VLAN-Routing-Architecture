@@ -1,0 +1,2 @@
+# Enterprise-Multi-Site-WAN-Infrastructure-Inter-VLAN-Routing-Architecture
+Multi-site network design and implementation project using Cisco Packet Tracer, prepared by  Eng  Mohamed Abd Elmaksoud Saad under supervision of Eng. Saher Waleed.  Features 3 ISR4331 routers linked via Serial WAN, 50.0.0.0 VLSM subnetting, VLANs, 802.1Q trunking, Router-on-a-Stick, OSPF Area 0, and secure SSH management with encrypted passwords.
